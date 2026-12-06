@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms sylvia_warbler_synthesizer_reentrancy_blocked
+#print axioms sylvia_warbler_synthesizer_underpaid_rejected
+#print axioms sylvia_warbler_synthesizer_zero_owner_rejected
+#print axioms sylvia_warbler_synthesizer_mint_preserves_cap
+#print axioms sylvia_warbler_synthesizer_mint_conserves_supply_diff
+end LeanVerify
