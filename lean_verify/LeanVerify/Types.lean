@@ -1,12 +1,9 @@
+-- Grounded in sylvia-warbler-synthesizer (contracts/QmoosaLaunchpadToken.sol, contracts/core/BaseDappContract.sol, contracts/interfaces/IBaseDapp.sol, test/BaseDappContract.t.sol)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+def sylvia_warbler_synthesizerUnitCostWei : Nat := 100000
+def sylvia_warbler_synthesizerMaxCap : Nat := 10000
+def sylvia_warbler_synthesizerDecimals : Nat := 18
+inductive SylviaWarblerSynthesizerErr where
+  | ok | unauthorized | reentrancyDetected | zeroAddress | underpaid | capExceeded
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
